@@ -1,6 +1,6 @@
 # Hi, I'm Joseph
 
-I'm from the old guard -- when we made software solely from my brain. Now I use my brain against the new guard: same tactics of the Old Guard but all of tactics from the new guard (and some more).
+I'm from the old guard -- when we made software solely from my brain. Now I use my brain against the new guard: same tactics of the Old Guard but intertwined with new tactics from the new guard.
 
 ---
 
