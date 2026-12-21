@@ -1,6 +1,6 @@
 # Hi, I'm Joseph
 
-I'm from the old guard -- when we made software solely from my brain. Now I use my brain against the new guard: same tactics of the Old Guard but intertwined with new tactics from the new guard.
+I'm from the old guard -- when we made software solely from my brain. Now I use my brain against the new guard: same tactics of the Old Guard but intertwined with new tactics from the new guard. Evolution is the change of frequencies in alleles and my keyboard will change the same if it's possible.
 
 ---
 
