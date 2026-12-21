@@ -1,27 +1,12 @@
 # Hi, I'm Joseph 🧪
 
-Software developer with **15 years of industry experience**, currently back in school full-time for a second bachelor's/associate's in Chemistry — building toward a career in **cheminformatics and computational drug discovery**.
-
----
-
-## 🔍 Open to part-time work in
-
-- **DevOps for cloud-native, Go-based systems** — Prometheus, Terraform, and similar infrastructure/observability tooling
-- **Backend development in memory-optimized open-source languages** — Go and Node.js (vanilla JS, no TypeScript)
-- **ML pipeline engineering for drug discovery** — building on the work in [`reinvent4-mol2mol`](https://github.com/nidhhoggr/reinvent4-mol2mol) and [`diffsbdd-docker`](https://github.com/nidhhoggr/diffsbdd-docker)
-
-Reach out if any of the above fits what you're hiring for.
+I from the old guard when we made software with out brain. Now I use my brain against the new guard.
 
 ---
 
 ## 🎓 Back in school for Chemistry
 
 Post-baccalaureate student at North Idaho College, pursuing an Associate of Science in Chemistry as a stepping stone toward a Chemistry/bioinformatics degree (WSU or University of Idaho) and a career in computational drug discovery.
-
-**This semester:**
-- Organic Chemistry 1 (with lab)
-- Biology — Intro to Cells (majors)
-- Linear Algebra
 
 ---
 
